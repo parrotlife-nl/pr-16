@@ -1,5 +1,13 @@
 # PR-16 Prompt Rhythm
 
+| | |
+|---|---|
+| **Status** | Live (proof of concept) |
+| **Live** | https://pr-16.parrotlife.nl |
+| **Hosting** | Cloudflare Worker `pr-16`: static assets in `public/` + `src/index.js` for `/api/beat` (Workers AI) |
+| **Deploy** | Automatic on push to `main` (Workers Builds: `npm run build`, then `npx wrangler deploy`) |
+| **Hub** | https://parrotlife.nl |
+
 A drum machine with 808 and 909 style sounds. You type the beat you want and Workers AI programs it. It runs as a single Cloudflare Worker at **https://pr-16.parrotlife.nl**.
 
 ```
