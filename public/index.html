@@ -216,8 +216,9 @@ function tick(){while(nextT<A.currentTime+.12){const off=cur%2?sd()*(2*S.swing/1
 function draw(){while(q.length&&q[0].t<=A.currentTime){mark(q.shift().s)}raf=requestAnimationFrame(draw)}
 let cols=[];
 function mark(s){if(last>=0&&cols[last])cols[last].forEach(e=>e.classList.remove('ph'));last=s;if(!cols[s])return;cols[s].forEach(e=>e.classList.add('ph'));
- const sq=$('#seq'),c=cols[s][0],hw=sq.querySelector('.rh')?.offsetWidth||0;
- if(Date.now()-touchT>2500&&(c.offsetLeft<sq.scrollLeft+hw||c.offsetLeft+c.offsetWidth>sq.scrollLeft+sq.clientWidth))sq.scrollTo({left:c.offsetLeft-hw-4,behavior:'smooth'})}
+ const sq=$('#seq');if(sq.scrollWidth<=sq.clientWidth+2||Date.now()-touchT<2500)return;
+ const c=cols[s][0],hw=sq.querySelector('.rh')?.offsetWidth||0,sr=sq.getBoundingClientRect(),cr=c.getBoundingClientRect();
+ if(cr.left<sr.left+hw||cr.right>sr.right)sq.scrollBy({left:cr.left-sr.left-hw-4,behavior:'smooth'})}
 function start(){audio();A.resume();const b=A.createBufferSource();b.buffer=A.createBuffer(1,1,22050);b.connect(A.destination);b.start();
  playing=true;cur=0;q=[];nextT=A.currentTime+.06;tick();timer=setInterval(tick,25);raf=requestAnimationFrame(draw);ui()}
 function stop(){playing=false;clearInterval(timer);cancelAnimationFrame(raf);q=[];if(last>=0&&cols[last])cols[last].forEach(e=>e.classList.remove('ph'));last=-1;ui()}
