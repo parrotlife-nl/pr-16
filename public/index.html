@@ -79,7 +79,6 @@ input[type=range]::-moz-range-thumb{width:16px;height:26px;border:0;border-radiu
 .mb{appearance:none;border:0;cursor:pointer;width:34px;height:30px;border-radius:5px;background:#3a3a36;color:var(--dim);font:800 13px "Archivo",sans-serif;box-shadow:inset 0 -2px 0 #151514}
 .mb[aria-pressed=true]{background:var(--yel);color:#1d1c19}
 .lv{height:28px}.lv::-webkit-slider-thumb{width:11px;height:20px;margin-top:-7px}.lv::-moz-range-thumb{width:11px;height:20px}
-.off .nm b,.off .nm small{color:#77725f}
 .mu .k{filter:saturate(.25)}
 .num{font:condensed 700 13px "Archivo",sans-serif;color:var(--dim);text-align:center;padding:2px 0 4px}
 .num.q{color:var(--cream)}.num.ph{color:var(--led);text-shadow:0 0 6px rgba(255,59,47,.7)}
@@ -94,6 +93,44 @@ input[type=range]::-moz-range-thumb{width:16px;height:26px;border:0;border-radiu
 .g0{--c:var(--red)}.g1{--c:var(--org)}.g2{--c:var(--yel)}.g3{--c:var(--cream)}
 .empty{grid-column:1/-1;padding:24px clamp(14px,3vw,28px);color:var(--dim)}
 .foot{margin:0;padding:12px clamp(14px,3vw,28px) 18px;font:condensed 500 14px/1.45 "Archivo",sans-serif;color:var(--dim);border-top:1px solid #111}
+/* 909 skin: brushed silver panel, dark control band, light grey step keys, orange accents */
+body[data-kit="909"] .dev{background:linear-gradient(180deg,#e6e5e0,#cfcec8 150px,#c3c2bc);box-shadow:0 30px 60px -20px rgba(0,0,0,.5),0 0 0 1px #8c8b85,inset 0 1px 0 #fff}
+[data-kit="909"] .logo b{color:#262624}[data-kit="909"] .logo b i{color:#f05a1e}
+[data-kit="909"] .logo span,[data-kit="909"] .kit>span,[data-kit="909"] .lbl,[data-kit="909"] .num,[data-kit="909"] .hd .rh,[data-kit="909"] .nm small,[data-kit="909"] .foot{color:#5d5c57}
+[data-kit="909"] .nm b,[data-kit="909"] .num.q,[data-kit="909"] .msg,[data-kit="909"] .foot a{color:#1f1f1d!important}
+[data-kit="909"] .msg.err{color:#b3261e}
+[data-kit="909"] .kbtn{background:linear-gradient(#f3f2ee,#d8d7d1);color:#262624;box-shadow:inset 0 -3px 0 #a7a69f,0 1px 2px rgba(0,0,0,.3)}
+[data-kit="909"] .prompt{background:#bebdb7;box-shadow:inset 0 2px 5px rgba(0,0,0,.22)}
+[data-kit="909"] #pi{background:#fdfcf8}
+[data-kit="909"] .chip{border-color:#8f8e88;color:#262624}[data-kit="909"] .chip:hover{border-color:#f05a1e}
+[data-kit="909"] .go{background:linear-gradient(#f5793a,#e0531a);box-shadow:inset 0 -3px 0 #a93a0e}
+[data-kit="909"] .trans{background:linear-gradient(#cfcec8,#c4c3bd);border-color:#9e9d97}
+[data-kit="909"] .ctl>span,[data-kit="909"] .seg>span{color:#55544f}[data-kit="909"] .ctl output{color:#1f1f1d}
+[data-kit="909"] .play,[data-kit="909"] .btn,[data-kit="909"] .seg button,[data-kit="909"] select{color:#262624;box-shadow:inset 0 -3px 0 #a7a69f,0 1px 2px rgba(0,0,0,.3)}
+[data-kit="909"] .play,[data-kit="909"] .btn,[data-kit="909"] .seg button{background:linear-gradient(#f3f2ee,#d8d7d1)}
+[data-kit="909"] .play{box-shadow:inset 0 -4px 0 #a7a69f,0 2px 0 #8d8c86}
+[data-kit="909"] select{background:linear-gradient(45deg,transparent 50%,#262624 50%) right 14px center/6px 6px no-repeat,linear-gradient(-45deg,transparent 50%,#262624 50%) right 9px center/6px 6px no-repeat,linear-gradient(#f3f2ee,#d8d7d1)}
+[data-kit="909"] select option{background:#f3f2ee;color:#262624}
+[data-kit="909"] .btn[aria-pressed=true],[data-kit="909"] .seg button[aria-pressed=true]{background:linear-gradient(#4a4a46,#2c2c2a);color:#fff;box-shadow:inset 0 -3px 0 #111}
+[data-kit="909"] .led{box-shadow:inset 0 2px 5px #000,0 1px 0 #fff}
+[data-kit="909"] .seq{background:#d2d1cb}
+[data-kit="909"] .rh{background:#c8c7c1;border-right-color:#a6a59f}
+[data-kit="909"] .mb{background:linear-gradient(#f0efea,#d9d8d2);color:#3a3a37;box-shadow:inset 0 -2px 0 #a7a69f}
+[data-kit="909"] .mb[aria-pressed=true]{background:#f05a1e;color:#fff}
+[data-kit="909"] input[type=range]::-webkit-slider-runnable-track{background:#8d8c86;box-shadow:inset 0 1px 2px rgba(0,0,0,.4)}
+[data-kit="909"] input[type=range]::-moz-range-track{background:#8d8c86}
+[data-kit="909"] input[type=range]::-webkit-slider-thumb{background:linear-gradient(#4a4a47,#232321);box-shadow:0 2px 3px rgba(0,0,0,.5),inset 0 -2px 0 #000}
+[data-kit="909"] input[type=range]::-moz-range-thumb{background:linear-gradient(#4a4a47,#232321)}
+[data-kit="909"] .k{--c:#d3d2cb;opacity:1;border-radius:3px;box-shadow:inset 0 -4px 0 #b1b0a9,0 1px 1px rgba(0,0,0,.25)}
+[data-kit="909"] .k::before{background:#4e1a15;opacity:.7}[data-kit="909"] .k[data-v="1"]::before,[data-kit="909"] .k[data-v="2"]::before{opacity:1}
+[data-kit="909"] .k[data-v="1"],[data-kit="909"] .k[data-v="2"]{--c:#fffefb;box-shadow:inset 0 -4px 0 #b1b0a9,0 0 0 1px #8f8e88,0 2px 4px rgba(0,0,0,.25)}
+[data-kit="909"] .k[data-v="2"]{box-shadow:inset 0 -4px 0 #b1b0a9,inset 0 0 0 3px #f05a1e}
+[data-kit="909"] .k.e{margin-right:7px}
+[data-kit="909"] .k.ph{filter:none;--c:#ffd8c2}[data-kit="909"] .k.ph[data-v="0"]{opacity:1}
+[data-kit="909"] .num.ph{color:#e0451a;text-shadow:none}
+[data-kit="909"] .mu .k{filter:none;opacity:.45}
+[data-kit="909"] .foot{border-top-color:#a6a59f}
+[data-kit="909"] .empty{color:#4a4a46}
 @media(max-width:860px){.trans{grid-template-columns:auto minmax(0,1fr)}.ctls{grid-column:1/-1}}
 @media(max-width:600px){:root{--hw:112px;--cw:30px;--kh:42px}
  .rh{grid-template-columns:minmax(0,1fr) 34px;grid-template-rows:auto auto;padding:4px 6px 4px 10px;gap:0 4px}
@@ -133,12 +170,17 @@ input[type=range]::-moz-range-thumb{width:16px;height:26px;border:0;border-radiu
   </div>
  </section>
  <section class="seq" id="seq" aria-label="Step sequencer"></section>
- <p class="foot">Tap a key to cycle off → hit → accent. Tap an instrument name to hear it. Greyed instruments don't exist on the selected machine, so they keep their original machine's sound. Space bar starts and stops. A proof of concept, open source under the MIT licence: <a href="https://github.com/parrotlife-nl/pr-16" style="color:var(--cream)">source on GitHub</a>.</p>
+ <p class="foot">Tap a key to cycle off → hit → accent. Tap an instrument name to hear it. Each machine has only its own instruments; rows the other machine doesn't have are hidden, and their steps come back when you switch back. Space bar starts and stops. A proof of concept, open source under the MIT licence: <a href="https://github.com/parrotlife-nl/pr-16" style="color:var(--cream)">source on GitHub</a>.</p>
 </div></div>
 <script>
 {
-const INS=[['BD','Bass drum','both'],['SD','Snare drum','both'],['LT','Low tom','both'],['MT','Mid tom','both'],['HT','Hi tom','both'],['LC','Low conga','808'],['MC','Mid conga','808'],['HC','Hi conga','808'],['RS','Rim shot','both'],['CL','Claves','808'],['CP','Hand clap','both'],['MA','Maracas','808'],['CB','Cowbell','808'],['CY','Cymbal / crash','both'],['RD','Ride','909'],['CH','Closed hat','both'],['OH','Open hat','both']];
+const INS=[['BD','Bass drum'],['SD','Snare drum'],['LT','Low tom'],['MT','Mid tom'],['HT','Hi tom'],['LC','Low conga'],['MC','Mid conga'],['HC','Hi conga'],['RS','Rim shot'],['CL','Claves'],['CP','Hand clap'],['MA','Maracas'],['CB','Cowbell'],['CY','Cymbal'],['RD','Ride cymbal'],['CH','Closed hat'],['OH','Open hat']];
 const IDS=INS.map(r=>r[0]);
+/* Each machine only has its own voices (CH before OH so the closed hat chokes the open hat) */
+const KITS={'808':['BD','SD','LT','MT','HT','LC','MC','HC','RS','CL','CP','MA','CB','CY','CH','OH'],'909':['BD','SD','LT','MT','HT','RS','CP','CY','RD','CH','OH']};
+const NAMES=Object.fromEntries(INS);
+const nameOf=id=>id==='CY'&&S.kit==='909'?'Crash cymbal':NAMES[id];
+const inKit=(id,k=S.kit)=>KITS[k].includes(id);
 const PRESETS=[
 {name:'Classic house',kit:'909',bpm:124,swing:54,kw:['house','deep','garage','chicago'],t:{BD:'X...X...X...X...',CP:'....x.......x...',CH:'xx.xxx.xxx.xxx.x',OH:'..X...X...X...X.'}},
 {name:'Warehouse techno',kit:'909',bpm:130,swing:50,kw:['techno','warehouse','berlin','industrial','rave'],t:{BD:'X...X...X...X...',CP:'....x.......x...',RS:'..x.....x..x....',CH:'xx.xxx.xxx.xxx.x',OH:'..x...x...x...x.',RD:'x.x.x.x.x.x.x.x.'}},
@@ -205,14 +247,12 @@ const V={
  CH(t,v,o,k){choke(t);hat(t,v,o,k,k==='808'?.05:.06)},
  OH(t,v,o,k){choke(t);ohG=hat(t,v,o,k,k==='808'?.38:.45)}
 };
-const AV=Object.fromEntries(INS.map(r=>[r[0],r[2]]));
-const eng=id=>AV[id]==='both'?S.kit:AV[id];
-function hit(id,t,v){try{V[id](t,v,TG[id],eng(id))}catch(e){}}
+function hit(id,t,v){if(!inKit(id))return;try{V[id](t,v,TG[id],S.kit)}catch(e){}}
 
 /* ---------- transport ---------- */
 let playing=false,cur=0,nextT=0,timer=null,q=[],last=-1,raf=0,touchT=0;
 const sd=()=>60/S.bpm/4;
-function tick(){while(nextT<A.currentTime+.12){const off=cur%2?sd()*(2*S.swing/100-1):0,t=nextT+off;for(const id of IDS){const v=S.steps[id][cur];if(v&&!S.mute[id])hit(id,t,v===2?1:.72)}q.push({s:cur,t});nextT+=sd();cur=(cur+1)%S.length}}
+function tick(){while(nextT<A.currentTime+.12){const off=cur%2?sd()*(2*S.swing/100-1):0,t=nextT+off;for(const id of KITS[S.kit]){const v=S.steps[id][cur];if(v&&!S.mute[id])hit(id,t,v===2?1:.72)}q.push({s:cur,t});nextT+=sd();cur=(cur+1)%S.length}}
 function draw(){while(q.length&&q[0].t<=A.currentTime){mark(q.shift().s)}raf=requestAnimationFrame(draw)}
 let cols=[];
 function mark(s){if(last>=0&&cols[last])cols[last].forEach(e=>e.classList.remove('ph'));last=s;if(!cols[s])return;cols[s].forEach(e=>e.classList.add('ph'));
@@ -226,13 +266,13 @@ function stop(){playing=false;clearInterval(timer);cancelAnimationFrame(raf);q=[
 /* ---------- UI ---------- */
 const seq=$('#seq');
 function render(){const n=S.length;seq.style.setProperty('--n',n);
- const rows=INS.filter(([id])=>!S.used||S.steps[id].slice(0,n).some(Boolean));
+ const rows=KITS[S.kit].filter(id=>!S.used||S.steps[id].slice(0,n).some(Boolean));
  let h=`<div class="grid" style="--n:${n}"><div class="row hd"><div class="rh">Instrument</div>${Array.from({length:n},(_,i)=>`<div class="num${i%4?'':' q'}" data-s="${i}">${i+1}</div>`).join('')}</div>`;
- h+=rows.map(([id,nm,av])=>{const off=av!=='both'&&av!==S.kit;return `<div class="row${off?' off':''}${S.mute[id]?' mu':''}" data-id="${id}"><div class="rh"><button type="button" class="nm" data-a="hear" aria-label="Hear ${nm}"><b>${id}</b><small>${nm}${off?' · '+av+' only':''}</small></button><button type="button" class="mb" data-a="mute" aria-pressed="${!!S.mute[id]}" aria-label="Mute ${nm}">M</button><input class="lv" type="range" min="0" max="100" value="${S.lvl[id]??80}" aria-label="${nm} level" data-a="lvl"></div>${Array.from({length:n},(_,i)=>`<button type="button" class="k g${(i%16)>>2}" data-s="${i}" data-v="${S.steps[id][i]}" aria-label="${nm} step ${i+1}"></button>`).join('')}</div>`}).join('');
+ h+=rows.map(id=>{const nm=nameOf(id);return `<div class="row${S.mute[id]?' mu':''}" data-id="${id}"><div class="rh"><button type="button" class="nm" data-a="hear" aria-label="Hear ${nm}"><b>${id}</b><small>${nm}</small></button><button type="button" class="mb" data-a="mute" aria-pressed="${!!S.mute[id]}" aria-label="Mute ${nm}">M</button><input class="lv" type="range" min="0" max="100" value="${S.lvl[id]??80}" aria-label="${nm} level" data-a="lvl"></div>${Array.from({length:n},(_,i)=>`<button type="button" class="k g${(i%16)>>2}${i%4===3?' e':''}" data-s="${i}" data-v="${S.steps[id][i]}" aria-label="${nm} step ${i+1}"></button>`).join('')}</div>`}).join('');
  if(!rows.length)h+=`<p class="empty">The pattern is empty. Type a beat above, pick a preset, or turn off "Used rows only" to program by hand.</p>`;
  seq.innerHTML=h+'</div>';
  cols=Array.from({length:n},()=>[]);seq.querySelectorAll('[data-s]').forEach(e=>cols[+e.dataset.s].push(e));last=-1}
-function ui(){document.querySelectorAll('.kbtn').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===S.kit));
+function ui(){document.body.dataset.kit=S.kit;const tc=document.querySelector('meta[name=theme-color]');if(tc)tc.content=S.kit==='909'?'#cfcec8':'#252523';document.querySelectorAll('.kbtn').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===S.kit));
  document.querySelectorAll('#len button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.l===S.length));
  $('#bpm').value=S.bpm;$('#bpmv').textContent=S.bpm;$('#sw').value=S.swing;$('#swv').textContent=S.swing===50?'straight':S.swing+'%';$('#vol').value=S.vol;
  $('#pname').textContent=S.name||'Untitled';$('#used').setAttribute('aria-pressed',S.used);
@@ -248,7 +288,7 @@ seq.addEventListener('input',e=>{if(e.target.dataset.a==='lvl'){S.lvl[e.target.c
 ['pointerdown','wheel','touchstart'].forEach(ev=>seq.addEventListener(ev,()=>touchT=Date.now(),{passive:true}));
 $('#play').onclick=()=>playing?stop():start();
 document.addEventListener('keydown',e=>{if(e.code==='Space'&&!/INPUT|SELECT|TEXTAREA|BUTTON/.test(e.target.tagName)){e.preventDefault();playing?stop():start()}});
-document.querySelectorAll('.kbtn').forEach(b=>b.onclick=()=>{S.kit=b.dataset.k;full();audio();A.resume();hit('BD',A.currentTime+.01,1)});
+document.querySelectorAll('.kbtn').forEach(b=>b.onclick=()=>{S.kit=b.dataset.k;full()});
 document.querySelectorAll('#len button').forEach(b=>b.onclick=()=>{const l=+b.dataset.l;if(l===S.length)return;snap();
  if(l===32&&IDS.every(id=>S.steps[id].slice(16).every(v=>!v)))IDS.forEach(id=>{for(let i=0;i<16;i++)S.steps[id][i+16]=S.steps[id][i]});S.length=l;full()});
 $('#bpm').oninput=e=>{S.bpm=+e.target.value;$('#bpmv').textContent=S.bpm;save()};
@@ -271,15 +311,15 @@ const toStr=id=>S.steps[id].slice(0,S.length).map(v=>'.xX'[v]).join('');
 function parseJSON(t){t=String(t||'');const a=t.indexOf('{'),b=t.lastIndexOf('}');if(a<0||b<a)throw new Error('no json');return JSON.parse(t.slice(a,b+1))}
 function apply(r){if(!r||typeof r!=='object'||!r.tracks||typeof r.tracks!=='object')throw new Error('bad');
  const len=+r.length===32?32:16,steps=blank();let hits=0;
- for(const k in r.tracks){const id=String(k).toUpperCase();if(!steps[id])continue;steps[id]=parseRow(String(r.tracks[k]).slice(0,len));hits+=steps[id].filter(Boolean).length}
+ const kit=r.kit==='808'||r.kit==='909'?r.kit:S.kit;for(const k in r.tracks){const id=String(k).toUpperCase();if(!steps[id]||!inKit(id,kit))continue;steps[id]=parseRow(String(r.tracks[k]).slice(0,len));hits+=steps[id].filter(Boolean).length}
  if(!hits)throw new Error('empty');snap();
- S.steps=steps;S.length=len;S.bpm=clamp(r.bpm,60,200,S.bpm);S.swing=clamp(r.swing,50,75,S.swing);if(r.kit==='808'||r.kit==='909')S.kit=r.kit;
+ S.steps=steps;S.length=len;S.bpm=clamp(r.bpm,60,200,S.bpm);S.swing=clamp(r.swing,50,75,S.swing);S.kit=kit;
  S.name=String(r.name||'AI beat').slice(0,40);full();say(String(r.note||'Done.').slice(0,200))}
 async function submit(){const req=$('#pi').value.trim();if(!req||busy)return;
  busy=true;const go=$('#go');go.disabled=true;go.textContent='Thinking…';msg.className='msg';msg.innerHTML='<span class="sp"></span>Programming the pattern…';
- const pattern={name:S.name,kit:S.kit,bpm:S.bpm,swing:S.swing,length:S.length,tracks:Object.fromEntries(IDS.filter(id=>S.steps[id].slice(0,S.length).some(Boolean)).map(id=>[id,toStr(id)]))};
+ const pattern={name:S.name,kit:S.kit,bpm:S.bpm,swing:S.swing,length:S.length,tracks:Object.fromEntries(KITS[S.kit].filter(id=>S.steps[id].slice(0,S.length).some(Boolean)).map(id=>[id,toStr(id)]))};
  const ac=new AbortController(),to=setTimeout(()=>ac.abort(),45000);
- try{const r=await fetch('/api/beat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({request:req,pattern}),signal:ac.signal});
+ try{const r=window.PR16_AI?await window.PR16_AI(req,pattern,KITS):await fetch('/api/beat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({request:req,pattern}),signal:ac.signal});
   let out={};try{out=await r.json()}catch(e){}
   if(r.ok&&out.tracks){apply(out);$('#pi').value='';if(!playing)start()}
   else if(r.status===429)say('Easy there: too many requests in a minute. Try again shortly.',true);
@@ -289,6 +329,7 @@ async function submit(){const req=$('#pi').value.trim();if(!req||busy)return;
  finally{clearTimeout(to);busy=false;go.disabled=false;go.textContent='Make it'}}
 const WORDS=[['cowbell','CB'],['clap','CP'],['open hat','OH'],['open hi','OH'],['hat','CH'],['hihat','CH'],['conga','HC'],['clave','CL'],['rim','RS'],['maraca','MA'],['shaker','MA'],['tom','MT'],['ride','RD'],['crash','CY'],['cymbal','CY'],['snare','SD'],['kick','BD'],['bass drum','BD']];
 function local(req,pre=''){const t=req.toLowerCase(),w=WORDS.find(([k])=>t.includes(k)),bpm=t.match(/(\d{2,3})\s*bpm/);
+ if(w&&!inKit(w[1])&&!/808|909/.test(t)){say(pre+'The '+S.kit+' has no '+w[0]+'. Switch to the '+(S.kit==='808'?'909':'808')+' for that.',true);return}
  if(w&&/\b(remove|no|without|drop|mute|delete|kill|less)\b/.test(t)){snap();S.steps[w[1]]=Array(32).fill(0);full();say(pre+'Removed the '+w[0]+'.');return}
  if(w&&/\b(add|more|with|put|give)\b/.test(t)){snap();const pat=w[1]==='CH'?'x.x.x.x.x.x.x.x.':w[1]==='BD'?'X...X...X...X...':w[1]==='SD'||w[1]==='CP'?'....x.......x...':'x..x..x...x.x...';S.steps[w[1]]=parseRow(pat+pat);if(S.used)render();full();say(pre+'Added a '+w[0]+' pattern.');return}
  const p=PRESETS.find(p=>p.kw.some(k=>t.includes(k))||t.includes(p.name.toLowerCase()));
