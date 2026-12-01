@@ -1,0 +1,37 @@
+name = "pr-16"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+# Copies self-hosted fonts into public/fonts before every deploy
+[build]
+command = "node scripts/fonts.mjs"
+
+# Static frontend (public/index.html)
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+# Workers AI (free plan: 10,000 Neurons/day)
+[ai]
+binding = "AI"
+
+[vars]
+MODEL = "@cf/zai-org/glm-4.7-flash"
+
+# Max 6 AI requests per visitor (IP) per minute
+[[ratelimits]]
+name = "RL_MINUTE"
+namespace_id = "1616"
+
+  [ratelimits.simple]
+  limit = 6
+  period = 60
+
+# Custom domain: parrotlife.nl must be an active zone in this Cloudflare account
+[[routes]]
+pattern = "pr-16.parrotlife.nl"
+custom_domain = true
+
+[observability]
+enabled = true
